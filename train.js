@@ -1,4 +1,16 @@
-console.log("Jack Ma maslahatlari");
+console.log("MITASK: A");
+function countLetter(harf, soz) {
+    let count = 0;
+    for(let i = 0; i < soz.length; i++) {
+        if (soz[i] === harf) {
+            count++;
+        }
+    }
+    return count;
+}
+console.log("Masalani yechimi", countLetter("g", "engineer"));
+
+/*console.log("Jack Ma maslahatlari");
 
 const list = [
     "yaxshi talaba boling", // 0-20
@@ -7,7 +19,7 @@ const list = [
     "siz kuchli bolgan narsalarni qiling", // 40-50
     "yoshlarga investitsiya qiling", // 50-60
     "endi dam oling, foydasi yoq endi", // 60
-];
+];*/
   // Callback functions
 
 /*function maslahatBering(a, callback) {
@@ -39,7 +51,7 @@ console.log("Passed here 1");*/
 
 // Asynchronous functions : 1 and 2
 
-async function maslahatBering(a) {
+/*async function maslahatBering(a) {
     if (typeof a !== "number") throw new Error("insert a number");
     else if (a <= 20) return list[0];
     else if (a > 20 && a <= 30) return list[1];
@@ -53,7 +65,7 @@ async function maslahatBering(a) {
         }, 5000);
        });
     }
-}
+}*/
 
 //ASYNCHRONOUS function with catch and then in pyramid style
 
@@ -89,7 +101,7 @@ console.log("passed here 1");
 console.log("passed here 1");*/
 
 //ASYNCHRONOUS function with await in comfy style
-async function run() {
+/*async function run() {
     let javob = await maslahatBering(25);
     console.log(javob);
     javob = await maslahatBering(70);
@@ -97,4 +109,4 @@ async function run() {
     javob = await maslahatBering(41);
     console.log(javob);
 }
-run();
+run();*/
