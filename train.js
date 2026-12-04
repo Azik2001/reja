@@ -1,4 +1,11 @@
 console.log("MITASK: A");
+/*TASK A
+Harf sifatida kiritilgan birinchi parametr, 
+kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
+Funktsiya tuzing
+Masalan: countLetter("e", "engineer")
+'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
+3 sonini qaytaradi*/
 function countLetter(harf, soz) {
     let count = 0;
     for(let i = 0; i < soz.length; i++) {
