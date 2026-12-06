@@ -1,4 +1,4 @@
-console.log("MITASK: A");
+//console.log("MITASK: A");
 /*TASK A
 Harf sifatida kiritilgan birinchi parametr, 
 kiritilgan ikkinchi parametr tarkibida nechta ekanligini qaytaruvchi
@@ -6,7 +6,7 @@ Funktsiya tuzing
 Masalan: countLetter("e", "engineer")
 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 3 sonini qaytaradi*/
-function countLetter(harf, soz) {
+/*function countLetter(harf, soz) {
     let count = 0;
     for(let i = 0; i < soz.length; i++) {
         if (soz[i] === harf) {
@@ -15,7 +15,7 @@ function countLetter(harf, soz) {
     }
     return count;
 }
-console.log("Masalani yechimi", countLetter("g", "engineer"));
+console.log("Masalani yechimi", countLetter("g", "engineer"));*/
 
 /*console.log("Jack Ma maslahatlari");
 
