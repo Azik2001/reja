@@ -6,7 +6,7 @@ hamda osha stringda qatnashgan raqamlarni
 MASALAN countDigits("ad2a54y79wet0sfgb9")
  7ni return qiladi.*/
 
-function countDigits(string) {
+/*function countDigits(string) {
   let count = 0;
   for (let i = 0; i < string.length; i++) {
     if (string[i] >= "0" && string[i] <= "9") {
@@ -15,7 +15,7 @@ function countDigits(string) {
   }
   return count;
 }
-console.log(countDigits("mongodb1atlas2node3va25"));
+console.log(countDigits("mongodb1atlas2node3va25"));*/
 
 
 
