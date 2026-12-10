@@ -1,3 +1,24 @@
+/*TASK D : 
+
+Shunday function tuzing, 
+u 2ta string parametr ega bolsin,
+ hamda agar har ikkala string bir hil harflardan iborat
+  bolsa true aks holda false qaytarsin
+
+MASALAN checkContent("mitgroup", "gmtiprou") 
+return qiladi true;*/
+
+
+function checkContent(string1, string2) {
+  return string1.split("").sort().join("") === string2.split("").sort().join("");
+}
+
+console.log(checkContent("mitgroup", "gmtiprou"));
+
+
+
+
+
 /*MITASK-C 
 
 Shunday class tuzing tuzing nomi Shop,
@@ -13,7 +34,7 @@ shop.sotish('non', 3) & shop.qabul('cola', 4)
 & shop.qoldiq() return hozir 20:50da 1ta non,
 5ta lagmon va 6ta cola mavjud!*/
 
-class Shop {
+/*class Shop {
   constructor(shashlik, qazon_kavob, qora_choy) {
     this.shashlik = shashlik;
     this.qazon_kavob = qazon_kavob;
@@ -41,7 +62,7 @@ const shop = new Shop(4, 5, 2);
 shop.qoldiq();
 shop.sotish("qazon_kavob", 3);
 shop.qabul("qora_choy", 4);
-shop.qoldiq();
+shop.qoldiq();*/
 
 
 /*TASK B: 
